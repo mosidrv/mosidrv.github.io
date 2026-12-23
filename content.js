@@ -13,13 +13,6 @@ window.portfolioContent = {
   ],
   experience: [
     {
-      organization: "Faradaneh Company",
-      role: "IT Specialist & Consultant",
-      period: "2025 — 2026",
-      location: "Shahrekord, Iran",
-      details: ["Implemented intelligent monitoring projects using artificial intelligence models."]
-    },
-    {
       organization: "IASBS — Zanjan",
       role: "Data Scientist & Teaching Assistant",
       period: "2022 — 2025",
