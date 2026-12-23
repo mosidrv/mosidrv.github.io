@@ -1,28 +1,11 @@
-# Mostafa Mahmoodian Darvishani — Personal Portfolio
+I am Mostafa Mahmoodian Darvishani, an IT Specialist and Data Scientist with an academic background in Computer Science and a strong interest in Artificial Intelligence, Machine Learning, and Bioinformatics.
 
-A responsive, single-page portfolio introducing Mostafa's work across IT, data science, artificial intelligence, and bioinformatics. The site uses plain HTML, CSS, and JavaScript and is designed to deploy on GitHub Pages without a build step or application dependencies.
+My professional journey combines practical experience in IT consulting and intelligent monitoring systems with academic research in bioinformatics, cancer data analysis, and probabilistic modeling.
 
-## Run locally
+I hold a Master's degree in Computer Science from IASBS, where my research focused on extracting causal relationships from gene regulatory networks using machine learning and probabilistic models.
 
-Open `index.html` in a browser, or start a local static server from this directory:
+I am particularly interested in exploring the intersection of technology, data, and intelligence, transforming complex information into meaningful insights and developing intelligent solutions to real-world challenges.
 
-```powershell
-python -m http.server 8000
-```
+I believe in continuous learning, analytical thinking, and the power of collaboration to create meaningful technological impact.
 
-Then visit <http://localhost:8000>.
-
-## Personalize the site
-
-Edit `content.js` to update the About introduction, interests, experience, education, skills, strengths, and languages. Add verified projects in `index.html` and `script.js`; do not add unverified claims or profile links. Replace `images/mosiblack.jpg` only with the original portrait or another image provided by Mostafa.
-
-## GitHub Pages deployment
-
-The workflow in `.github/workflows/pages.yml` deploys the repository root to GitHub Pages after each push to `main`, or when manually started from the Actions tab.
-
-1. Create a public repository named `mosidrv.github.io` under the `mosidrv` account.
-2. Push this project to its `main` branch.
-3. In the repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source if it is not already selected.
-4. Confirm the **Deploy portfolio to GitHub Pages** workflow succeeds. The site is then available at <https://mosidrv.github.io/>.
-
-No build command or package installation is needed.
+[https://mosidrv.github.io](https://mosidrv.github.io/)
