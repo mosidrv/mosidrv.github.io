@@ -51,7 +51,6 @@ img { display: block; max-width: 100%; }
 }
 .navigation { min-height: 78px; display: flex; align-items: center; justify-content: space-between; }
 .wordmark { font-family: var(--display); font-size: 15px; font-weight: 800; letter-spacing: -.055em; }
-.wordmark span { color: var(--secondary); }
 .nav-links { display: flex; align-items: center; gap: 31px; }
 .nav-links > a:not(.nav-github) { color: #555; font-size: 12px; transition: color .2s ease; }
 .nav-links > a:not(.nav-github):hover, .nav-links > a:not(.nav-github):focus-visible { color: var(--ink); }
